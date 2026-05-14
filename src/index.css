@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Geist', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #050505;
+  color: white;
+  font-family: Inter, sans-serif;
+}
